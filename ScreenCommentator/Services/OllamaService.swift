@@ -3,25 +3,25 @@ import AppKit
 import CoreGraphics
 
 enum OllamaModel: String, CaseIterable, Identifiable, Sendable {
-    case qwen25vl_3b = "qwen2.5vl:3b"
+    case qwen35_9b = "qwen3.5:9b"
     case gemma3_4b = "gemma3:4b"
     case gemma3_12b = "gemma3:12b"
-    case qwen3_vl_8b = "qwen3-vl:8b"
+    case qwen35_27b = "qwen3.5:27b"
 
     var id: String { rawValue }
 
     var displayName: String {
         switch self {
-        case .qwen25vl_3b: return "Qwen2.5-VL 3B (fast)"
+        case .qwen35_9b: return "Qwen3.5 9B"
         case .gemma3_4b: return "Gemma 3 4B"
         case .gemma3_12b: return "Gemma 3 12B"
-        case .qwen3_vl_8b: return "Qwen3-VL 8B (slow)"
+        case .qwen35_27b: return "Qwen3.5 27B"
         }
     }
 
     var isThinkingModel: Bool {
         switch self {
-        case .qwen3_vl_8b: return true
+        case .qwen35_27b: return true
         default: return false
         }
     }

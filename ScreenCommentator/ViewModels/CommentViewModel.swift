@@ -12,7 +12,7 @@ final class CommentViewModel: ObservableObject {
 
     // Provider & model selection
     @Published var selectedProvider: CommentProvider = .ollama
-    @Published var selectedOllamaModel: OllamaModel = .qwen25vl_3b
+    @Published var selectedOllamaModel: OllamaModel = .qwen35_9b
     @Published var selectedGeminiModel: GeminiModel = .flash25Lite
     @Published var geminiApiKey: String = "" {
         didSet { UserDefaults.standard.set(geminiApiKey, forKey: "geminiApiKey") }
